@@ -1,0 +1,1 @@
+const e="2026-12-03T11:14:56.232Z",t="2026-12-03 11:14",o=[],n=[],c="客户构建不含覆盖度数据（内部视图）",s={generatedAt:e,generatedAtLocal:t,modules:o,pendingReview:n,customerNote:c};export{c as customerNote,s as default,e as generatedAt,t as generatedAtLocal,o as modules,n as pendingReview};
